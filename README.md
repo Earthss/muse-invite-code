@@ -1,6 +1,6 @@
 # Muse Invite Code
 
-Muse 邀请码 / Invite code: `36QO8X`
+Muse 邀请码 / Invite code: `4TUPWW`
 
 ## 使用方法
 
